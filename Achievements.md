@@ -52,3 +52,11 @@ GET https://collect.raelys.com/api/achievements?name_en_cont=tankless
     "results": [ ... ]
 }
 ```
+
+## Note
+
+Achievements is by far the bulkiest endpoint this API has for offer. Chances are, you really don't need to retrieve ALL of the achievement data at once. Please consider at least separating your queries by achievement type:
+
+```
+GET https://collect.raelys.com/api/achievements?category_type_name_en_eq=Battle
+```
