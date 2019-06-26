@@ -2,16 +2,6 @@
 
 This is a RESTful JSON API designed to provide you with all of the application's available data in an API format. Use the navigation on the right to get more details on the individual endpoints.
 
-## Limit
-
-By default, your query will be limited to 10 results. If you need more than that, you can increase the limit by providing a larger value. You can also provide a smaller limit if you'd like.
-
-```
-https://collect.raelys.com/api/mounts?limit=9000
-```
-
-Pagination is not supported, so just provide a large limit if you need to query all of the available data for an endpoint.
-
 ## Language
 
 The API data is available in English, French, German, and Japanese. To request the data in a specific language, just provide the language parameter with the desired locale. Please be aware that not all card "source" data is localized.
@@ -70,7 +60,15 @@ You can provide any number of query parameters and they will be AND'd together (
 https://collect.raelys.com/api/orchestrions?description_en_cont=Eureka&patch_gt=4.1&language=en
 ```
 
-### Final Notes
+## Limit
+
+By default, the full data set is returned for each endpoint that returns multiple results. Aside from refining the data set with a search query, you can also set a hard limit on the amount of results to return.
+
+```
+https://collect.raelys.com/api/mounts?limit=9000
+```
+
+## Final Notes
 
 If any of your query conditions are invalid, the API will ignore it. If you find yourself pulling back the full list of results, something is probably wrong!
 
