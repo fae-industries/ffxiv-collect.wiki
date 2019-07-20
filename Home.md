@@ -23,7 +23,7 @@ Each of the provided endpoints is searchable via [Ransack](https://github.com/ac
 
 ### Example
 
-I want to query the Minions endpoint and find all of the minions whose names starts with "wind-up". I add the query parameter `name_en_start=wind-up` which will tell the API to look for all collectables with a **name** (**En**glish) **start**ing with "wind-up". This will make my API call look like the following:
+I want to query the Minions endpoint and find all of the minions whose names starts with "wind-up". I add the query parameter `name_en_start=wind-up` which will tell the API to look for all minions with a **name** (**En**glish) **start**ing with "wind-up". This will make my API call look like the following:
 
 ```
 https://collect.raelys.com/api/minions?name_en_start=wind-up
