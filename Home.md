@@ -65,7 +65,7 @@ https://collect.raelys.com/api/orchestrions?description_en_cont=Eureka&patch_gt=
 By default, the full data set is returned for each endpoint that returns multiple results. Aside from refining the data set with a search query, you can also set a hard limit on the amount of results to return.
 
 ```
-https://collect.raelys.com/api/mounts?limit=9000
+https://collect.raelys.com/api/mounts?limit=10
 ```
 
 ## Final Notes
