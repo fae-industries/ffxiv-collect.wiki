@@ -4,7 +4,7 @@ This is a RESTful JSON API designed to provide you with all of the application's
 
 ## Language
 
-The API data is available in English, French, German, and Japanese. To request the data in a specific language, just provide the language parameter with the desired locale. Please be aware that not all card "source" data is localized.
+The API data is available in English, French, German, and Japanese. To request the data in a specific language, just provide the language parameter with the desired locale. Please be aware that not all collectable "source" data is localized.
 
 ```
 https://collect.raelys.com/api/mounts/1?language=fr
@@ -23,7 +23,7 @@ Each of the provided endpoints is searchable via [Ransack](https://github.com/ac
 
 ### Example
 
-I want to query the Minions endpoint and find all of the minions whose names starts with "wind-up". I add the query parameter `name_en_start=wind-up` which will tell the API to look for all cards with a **name** (**En**glish) **start**ing with "wind-up". This will make my API call look like the following:
+I want to query the Minions endpoint and find all of the minions whose names starts with "wind-up". I add the query parameter `name_en_start=wind-up` which will tell the API to look for all collectables with a **name** (**En**glish) **start**ing with "wind-up". This will make my API call look like the following:
 
 ```
 https://collect.raelys.com/api/minions?name_en_start=wind-up
