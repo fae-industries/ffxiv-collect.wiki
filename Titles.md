@@ -1,12 +1,12 @@
 ## Get Title
 ```
-GET https://collect.raelys.com/api/titles/:id
+GET https://ffxivcollect.com/api/titles/:id
 ```
 
 #### Example
 
 ```
-GET `https://collect.raelys.com/api/titles/1`
+GET `https://ffxivcollect.com/api/titles/1`
 ```
 
 ```json
@@ -16,7 +16,7 @@ GET `https://collect.raelys.com/api/titles/1`
     "female_name": "…The Insatiable",
     "order": 1,
     "owned": "0%",
-    "icon": "https://collect.raelys.com/images/achievements/136.png",
+    "icon": "https://ffxivcollect.com/images/achievements/136.png",
     "achievement": {
         "id": 136,
         "name": "Armed To The Teeth",
@@ -25,7 +25,7 @@ GET `https://collect.raelys.com/api/titles/1`
         "order": 14,
         "patch": "2.0",
         "owned": "0%",
-        "icon": "https://collect.raelys.com/images/achievements/2502.png",
+        "icon": "https://ffxivcollect.com/images/achievements/2502.png",
         "category": {
             "id": 19,
             "name": "Items"
@@ -40,12 +40,12 @@ GET `https://collect.raelys.com/api/titles/1`
 
 ## Title List
 ```
-GET https://collect.raelys.com/api/titles
+GET https://ffxivcollect.com/api/titles
 ```
 
 ## Title Search
 ```
-GET https://collect.raelys.com/api/titles?name_en_cont=caster
+GET https://ffxivcollect.com/api/titles?name_en_cont=caster
 ```
 
 #### Example
