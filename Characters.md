@@ -3,13 +3,13 @@
 Retrieve a character's collection data by their Lodestone character ID. This data will be unavailable if the character is not being tracked, or if it is set to private. Triple Triad data is provided by the character's verified user if they have a public [Another Triple Triad Tracker](https://triad.raelys.com/) account.
 
 ```
-GET https://collect.raelys.com/api/characters/:id
+GET https://ffxivcollect.com/api/characters/:id
 ```
 
 #### Example
 
 ```
-GET https://collect.raelys.com/api/characters/7660136
+GET https://ffxivcollect.com/api/characters/7660136
 ```
 
 ```json
