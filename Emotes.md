@@ -1,12 +1,12 @@
 ## Get Emote
 ```
-GET https://collect.raelys.com/api/emotes/:id
+GET https://ffxivcollect.com/api/emotes/:id
 ```
 
 #### Example
 
 ```
-GET https://collect.raelys.com/api/emotes/59
+GET https://ffxivcollect.com/api/emotes/59
 ```
 
 ```json
@@ -17,7 +17,7 @@ GET https://collect.raelys.com/api/emotes/59
     "patch": "2.0",
     "item_id": null,
     "owned": "34%",
-    "icon": "https://collect.raelys.com/images/emotes/59.png",
+    "icon": "https://ffxivcollect.com/images/emotes/59.png",
     "category": {
         "id": 1,
         "name": "General"
@@ -35,12 +35,12 @@ GET https://collect.raelys.com/api/emotes/59
 
 ## Emote List
 ```
-GET https://collect.raelys.com/api/emotes
+GET https://ffxivcollect.com/api/emotes
 ```
 
 ## Emote Search
 ```
-GET https://collect.raelys.com/api/emotes?name_en_cont=ranger
+GET https://ffxivcollect.com/api/emotes?name_en_cont=ranger
 ```
 
 #### Example
