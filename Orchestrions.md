@@ -1,12 +1,12 @@
 ## Get Orchestrion
 ```
-GET https://collect.raelys.com/api/orchestrions/:id
+GET https://ffxivcollect.com/api/orchestrions/:id
 ```
 
 #### Example
 
 ```
-GET https://collect.raelys.com/api/orchestrions/1
+GET https://ffxivcollect.com/api/orchestrions/1
 ```
 
 ```json
@@ -18,18 +18,18 @@ GET https://collect.raelys.com/api/orchestrions/1
     "item_id": null,
     "owned": "28%",
     "number": "002",
-    "icon": "https://collect.raelys.com/images/orchestrion.png"
+    "icon": "https://ffxivcollect.com/images/orchestrion.png"
 }
 ```
 
 ## Orchestrion List
 ```
-GET https://collect.raelys.com/api/orchestrions
+GET https://ffxivcollect.com/api/orchestrions
 ```
 
 ## Orchestrion Search
 ```
-GET https://collect.raelys.com/api/orchestrions?name_en_eq=Oblivion
+GET https://ffxivcollect.com/api/orchestrions?name_en_eq=Oblivion
 ```
 
 #### Example
