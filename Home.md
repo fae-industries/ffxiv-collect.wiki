@@ -7,7 +7,7 @@ This is a RESTful JSON API designed to provide you with all of the application's
 The API data is available in English, French, German, and Japanese. To request the data in a specific language, just provide the language parameter with the desired locale. Please be aware that not all collectable "source" data is localized.
 
 ```
-https://collect.raelys.com/api/mounts/1?language=fr
+https://ffxivcollect.com/api/mounts/1?language=fr
 ```
 
 | Language | Locale |
@@ -26,7 +26,7 @@ Each of the provided endpoints is searchable via [Ransack](https://github.com/ac
 I want to query the Minions endpoint and find all of the minions whose names starts with "wind-up". I add the query parameter `name_en_start=wind-up` which will tell the API to look for all minions with a **name** (**En**glish) **start**ing with "wind-up". This will make my API call look like the following:
 
 ```
-https://collect.raelys.com/api/minions?name_en_start=wind-up
+https://ffxivcollect.com/api/minions?name_en_start=wind-up
 ```
 
 #### Predicates
@@ -49,15 +49,15 @@ Now that you've seen all of the predicates, let's take a look at them in action.
 If I want to query the first 5 minions by their ID, I can use any of the following:
 
 ```
-https://collect.raelys.com/api/minions?id_in=[1, 2, 3, 4, 5]
-https://collect.raelys.com/api/minions?id_in=1..5
-https://collect.raelys.com/api/minions?id_in=1...6
+https://ffxivcollect.com/api/minions?id_in=[1, 2, 3, 4, 5]
+https://ffxivcollect.com/api/minions?id_in=1..5
+https://ffxivcollect.com/api/minions?id_in=1...6
 ```
 
 You can provide any number of query parameters and they will be AND'd together (no OR, sorry!) The following will let me find all Orchestrion rolls from Eureka added after patch 4.1.
 
 ```
-https://collect.raelys.com/api/orchestrions?description_en_cont=Eureka&patch_gt=4.1&language=en
+https://ffxivcollect.com/api/orchestrions?description_en_cont=Eureka&patch_gt=4.1&language=en
 ```
 
 ## Limit
@@ -65,7 +65,7 @@ https://collect.raelys.com/api/orchestrions?description_en_cont=Eureka&patch_gt=
 By default, the full data set is returned for each endpoint that returns multiple results. Aside from refining the data set with a search query, you can also set a hard limit on the amount of results to return.
 
 ```
-https://collect.raelys.com/api/mounts?limit=10
+https://ffxivcollect.com/api/mounts?limit=10
 ```
 
 ## Final Notes
