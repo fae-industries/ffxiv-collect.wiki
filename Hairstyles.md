@@ -1,12 +1,12 @@
 ## Get Hairstyle
 ```
-GET https://collect.raelys.com/api/hairstyles/:id
+GET https://ffxivcollect.com/api/hairstyles/:id
 ```
 
 #### Example
 
 ```
-GET https://collect.raelys.com/api/hairstyles/228
+GET https://ffxivcollect.com/api/hairstyles/228
 ```
 
 ```json
@@ -17,7 +17,7 @@ GET https://collect.raelys.com/api/hairstyles/228
     "patch": "2.4",
     "item_id": null,
     "owned": "19%",
-    "icon": "https://collect.raelys.com/images/hairstyles/228.png",
+    "icon": "https://ffxivcollect.com/images/hairstyles/228.png",
     "sources": [
         {
             "type": "Quest",
@@ -31,12 +31,12 @@ GET https://collect.raelys.com/api/hairstyles/228
 
 ## Hairstyle List
 ```
-GET https://collect.raelys.com/api/hairstyles
+GET https://ffxivcollect.com/api/hairstyles
 ```
 
 ## Hairstyle Search
 ```
-GET https://collect.raelys.com/api/hairstyles?name_en_cont=scion
+GET https://ffxivcollect.com/api/hairstyles?name_en_cont=scion
 ```
 
 #### Example
