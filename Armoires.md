@@ -1,12 +1,12 @@
 ## Get Armoire
 ```
-GET https://collect.raelys.com/api/armoires/:id
+GET https://ffxivcollect.com/api/armoires/:id
 ```
 
 #### Example
 
 ```
-GET https://collect.raelys.com/api/armoires/1
+GET https://ffxivcollect.com/api/armoires/1
 ```
 
 ```json
@@ -16,7 +16,7 @@ GET https://collect.raelys.com/api/armoires/1
     "order": 1001,
     "patch": "2.0",
     "owned": "14%",
-    "icon": "https://collect.raelys.com/images/armoire/1.png",
+    "icon": "https://ffxivcollect.com/images/armoire/1.png",
     "category": {
         "id": 1,
         "name": "Artifact Armor"
@@ -34,12 +34,12 @@ GET https://collect.raelys.com/api/armoires/1
 
 ## Armoire List
 ```
-GET https://collect.raelys.com/api/armoires
+GET https://ffxivcollect.com/api/armoires
 ```
 
 ## Armoire Search
 ```
-GET https://collect.raelys.com/api/armoires?name_en_cont=lucian
+GET https://ffxivcollect.com/api/armoires?name_en_cont=lucian
 ```
 
 #### Example
