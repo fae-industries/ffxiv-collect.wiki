@@ -1,12 +1,12 @@
 ## Get Barding
 ```
-GET https://collect.raelys.com/api/bardings/:id
+GET https://ffxivcollect.com/api/bardings/:id
 ```
 
 #### Example
 
 ```
-GET https://collect.raelys.com/api/bardings/1
+GET https://ffxivcollect.com/api/bardings/1
 ```
 
 ```json
@@ -16,7 +16,7 @@ GET https://collect.raelys.com/api/bardings/1
     "patch": "2.0",
     "item_id": null,
     "owned": "21%",
-    "icon": "https://collect.raelys.com/images/bardings/1.png",
+    "icon": "https://ffxivcollect.com/images/bardings/1.png",
     "sources": [
         {
             "type": "Other",
@@ -30,12 +30,12 @@ GET https://collect.raelys.com/api/bardings/1
 
 ## Barding List
 ```
-GET https://collect.raelys.com/api/bardings
+GET https://ffxivcollect.com/api/bardings
 ```
 
 ## Barding Search
 ```
-GET https://collect.raelys.com/api/bardings?name_en_cont=gridanian
+GET https://ffxivcollect.com/api/bardings?name_en_cont=gridanian
 ```
 
 #### Example
