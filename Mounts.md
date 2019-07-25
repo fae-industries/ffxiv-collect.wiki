@@ -1,12 +1,12 @@
 ## Get Mount
 ```
-GET https://collect.raelys.com/api/mounts/:id
+GET https://ffxivcollect.com/api/mounts/:id
 ```
 
 #### Example
 
 ```
-GET https://collect.raelys.com/api/mounts/1
+GET https://ffxivcollect.com/api/mounts/1
 ```
 
 ```json
@@ -23,8 +23,8 @@ GET https://collect.raelys.com/api/mounts/1
     "patch": "2.0",
     "item_id": null,
     "owned": "99%",
-    "image": "https://collect.raelys.com/images/mounts/large/1.png",
-    "icon": "https://collect.raelys.com/images/mounts/small/1.png",
+    "image": "https://ffxivcollect.com/images/mounts/large/1.png",
+    "icon": "https://ffxivcollect.com/images/mounts/small/1.png",
     "sources": [
         {
             "type": "Quest",
@@ -50,12 +50,12 @@ GET https://collect.raelys.com/api/mounts/1
 
 ## Mount List
 ```
-GET https://collect.raelys.com/api/mounts
+GET https://ffxivcollect.com/api/mounts
 ```
 
 ## Mount Search
 ```
-GET https://collect.raelys.com/api/mounts?name_en_cont=kamuy
+GET https://ffxivcollect.com/api/mounts?name_en_cont=kamuy
 ```
 
 #### Example
