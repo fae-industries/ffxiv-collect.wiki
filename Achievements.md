@@ -1,12 +1,12 @@
 ## Get Achievement
 ```
-GET https://collect.raelys.com/api/achievements/:id
+GET https://ffxivcollect.com/api/achievements/:id
 ```
 
 #### Example
 
 ```
-GET https://collect.raelys.com/api/achievements/1
+GET https://ffxivcollect.com/api/achievements/1
 ```
 
 ```json
@@ -18,7 +18,7 @@ GET https://collect.raelys.com/api/achievements/1
     "order": 1,
     "patch": "2.0",
     "owned": "100%",
-    "icon": "https://collect.raelys.com/images/achievements/262.png",
+    "icon": "https://ffxivcollect.com/images/achievements/262.png",
     "category": {
         "id": 1,
         "name": "Battle"
@@ -32,12 +32,12 @@ GET https://collect.raelys.com/api/achievements/1
 
 ## Achievement List
 ```
-GET https://collect.raelys.com/api/achievements
+GET https://ffxivcollect.com/api/achievements
 ```
 
 ## Achievement Search
 ```
-GET https://collect.raelys.com/api/achievements?name_en_cont=tankless
+GET https://ffxivcollect.com/api/achievements?name_en_cont=tankless
 ```
 
 #### Example
@@ -58,5 +58,5 @@ GET https://collect.raelys.com/api/achievements?name_en_cont=tankless
 Achievements is by far the bulkiest endpoint this API has for offer. Chances are, you really don't need to retrieve ALL of the achievement data at once. Please consider at least separating your queries by achievement type:
 
 ```
-GET https://collect.raelys.com/api/achievements?category_type_name_en_eq=Battle
+GET https://ffxivcollect.com/api/achievements?category_type_name_en_eq=Battle
 ```
