@@ -1,12 +1,12 @@
 ## Get Minion
 ```
-GET https://collect.raelys.com/api/minions/:id
+GET https://ffxivcollect.com/api/minions/:id
 ```
 
 #### Example
 
 ```
-GET https://collect.raelys.com/api/minions/1
+GET https://ffxivcollect.com/api/minions/1
 ```
 
 ```json
@@ -26,8 +26,8 @@ GET https://collect.raelys.com/api/minions/1
         "id": 2,
         "name": "Monster"
     },
-    "image": "https://collect.raelys.com/images/minions/large/1.png",
-    "icon": "https://collect.raelys.com/images/minions/small/1.png",
+    "image": "https://ffxivcollect.com/images/minions/large/1.png",
+    "icon": "https://ffxivcollect.com/images/minions/small/1.png",
     "owned": "80%",
     "sources": [
         {
@@ -61,12 +61,12 @@ GET https://collect.raelys.com/api/minions/1
 
 ## Minion List
 ```
-GET https://collect.raelys.com/api/minions
+GET https://ffxivcollect.com/api/minions
 ```
 
 ## Minion Search
 ```
-GET https://collect.raelys.com/api/minions?name_en_cont=wind-up
+GET https://ffxivcollect.com/api/minions?name_en_cont=wind-up
 ```
 
 #### Example
