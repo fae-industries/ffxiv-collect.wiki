@@ -49,7 +49,7 @@ Now that you've seen all of the predicates, let's take a look at them in action.
 If I want to query the first 5 minions by their ID, I can use any of the following:
 
 ```
-https://ffxivcollect.com/api/minions?id_in=[1, 2, 3, 4, 5]
+https://ffxivcollect.com/api/minions?id_in=1,2,3,4,5
 https://ffxivcollect.com/api/minions?id_in=1..5
 https://ffxivcollect.com/api/minions?id_in=1...6
 ```
