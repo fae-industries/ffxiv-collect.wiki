@@ -17,48 +17,52 @@ GET https://ffxivcollect.com/api/characters/7660136
     "id": 7660136,
     "name": "Raelys Skyborn",
     "server": "Behemoth",
-    "portrait": "https://img2.finalfantasyxiv.com/f/b5c5262d6b815323429226b5c40ba9c2_be20385e18333edb329d4574f364a1f0fl0_640x873.jpg",
-    "avatar": "https://img2.finalfantasyxiv.com/f/b5c5262d6b815323429226b5c40ba9c2_be20385e18333edb329d4574f364a1f0fc0_96x96.jpg",
-    "last_parsed": "2019-06-20T14:58:27.000Z",
+    "portrait": "https://img2.finalfantasyxiv.com/f/b5c5262d6b815323429226b5c40ba9c2_be20385e18333edb329d4574f364a1f0fl0_640x873.jpg?1593042831",
+    "avatar": "https://img2.finalfantasyxiv.com/f/b5c5262d6b815323429226b5c40ba9c2_be20385e18333edb329d4574f364a1f0fc0_96x96.jpg?1593042831",
+    "last_parsed": "2020-06-25T00:16:42.000Z",
     "verified": true,
     "achievements": {
-        "count": 1167,
-        "total": 2180,
-        "points": 10120,
-        "points_total": 19985,
+        "count": 1358,
+        "total": 2535,
+        "points": 11805,
+        "points_total": 23095,
         "public": true
     },
     "mounts": {
-        "count": 87,
-        "total": 140
+        "count": 102,
+        "total": 170
     },
     "minions": {
-        "count": 246,
-        "total": 317
+        "count": 286,
+        "total": 368
     },
     "orchestrions": {
-        "count": 254,
-        "total": 306
+        "count": 313,
+        "total": 380
     },
     "emotes": {
-        "count": 58,
-        "total": 81
+        "count": 65,
+        "total": 91
     },
     "bardings": {
-        "count": 26,
-        "total": 67
+        "count": 33,
+        "total": 75
     },
     "hairstyles": {
-        "count": 8,
-        "total": 18
+        "count": 11,
+        "total": 21
     },
     "armoires": {
         "count": 0,
-        "total": 426
+        "total": 474
+    },
+    "spells": {
+        "count": 80,
+        "total": 80
     },
     "triad": {
-        "count": 252,
-        "total": 252
+        "count": 293,
+        "total": 293
     }
 }
 ```
