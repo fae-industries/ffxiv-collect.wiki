@@ -66,3 +66,10 @@ GET https://ffxivcollect.com/api/characters/7660136
     }
 }
 ```
+
+### Get Character with IDs
+If you would like to see the individual IDs for each of a character's collections, you can pass the optional parameter `?ids=1`.
+
+```
+GET https://ffxivcollect.com/api/characters/7660136?ids=1
+```
