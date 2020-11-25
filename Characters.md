@@ -76,7 +76,7 @@ GET https://ffxivcollect.com/api/characters/7660136?ids=1
 
 ## Get Character by Discord User ID
 
-Retrieves the collection data for the character currently selected by the given Discord user. This data will be unavailable if the user has no character selected, or if their currently selected character is set to private. This is intended to serve as a handy redirect for applications that do not want to keep track of a user's character ID. If you have the character ID available, please use the [Get Character](#get-character) endpoint.
+Retrieves the collection data for the character currently selected by the given Discord user. This data will be unavailable if the user has no character selected, or if their currently selected character is set to private. This is intended to serve as a handy redirect for applications that do not want to keep track of a user's character ID. If you have the character ID available to you, please use the [Get Character](#get-character) endpoint.
 
 ```
 GET https://ffxivcollect.com/api/users/:id
