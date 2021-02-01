@@ -6,7 +6,7 @@ GET https://ffxivcollect.com/api/titles/:id
 #### Example
 
 ```
-GET `https://ffxivcollect.com/api/titles/1`
+GET https://ffxivcollect.com/api/titles/1
 ```
 
 ```json
