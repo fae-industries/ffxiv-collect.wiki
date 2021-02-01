@@ -17,8 +17,8 @@ GET https://ffxivcollect.com/api/achievements/1
     "points": 5,
     "order": 1,
     "patch": "2.0",
-    "owned": "100%",
-    "icon": "https://ffxivcollect.com/images/achievements/262.png",
+    "owned": "99%",
+    "icon": "https://ffxivcollect.com/images/achievements/2565.png",
     "category": {
         "id": 1,
         "name": "Battle"
