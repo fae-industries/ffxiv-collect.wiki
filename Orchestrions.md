@@ -16,9 +16,13 @@ GET https://ffxivcollect.com/api/orchestrions/1
     "description": "Available for MGP exchange at the Gold Saucer.",
     "patch": "3.25",
     "item_id": null,
-    "owned": "28%",
+    "owned": "57%",
     "number": "002",
-    "icon": "https://ffxivcollect.com/images/orchestrion.png"
+    "icon": "https://ffxivcollect.com/images/orchestrion.png",
+    "category": {
+        "id": 6,
+        "name": "Others"
+    }
 }
 ```
 
