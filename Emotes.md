@@ -14,9 +14,10 @@ GET https://ffxivcollect.com/api/emotes/59
     "id": 59,
     "name": "Imperial Salute",
     "command": "/imperialsalute",
+    "order": 11,
     "patch": "2.0",
     "item_id": null,
-    "owned": "34%",
+    "owned": "88%",
     "icon": "https://ffxivcollect.com/images/emotes/59.png",
     "category": {
         "id": 1,
