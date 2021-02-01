@@ -15,20 +15,21 @@ GET `https://ffxivcollect.com/api/titles/1`
     "name": "…The Insatiable",
     "female_name": "…The Insatiable",
     "order": 1,
+    "patch": "2.0",
     "owned": "0%",
-    "icon": "https://ffxivcollect.com/images/achievements/136.png",
+    "icon": "https://ffxivcollect.com/images/achievements/2502.png",
     "achievement": {
         "id": 136,
         "name": "Armed To The Teeth",
-        "description": "Obtain Curtana, a Holy Shield, a pair of Sphairai, a Bravura, Gae Bolg, the Artemis Bow, Thyrus, a Stardust Rod, the Veil of Wiyu, and a copy of the Omnilex in the quest “A Relic Reborn.”",
+        "description": "Obtain Curtana, a Holy Shield, a pair of Sphairai, a Bravura, Gae Bolg, the Artemis Bow, Thyrus, a Stardust Rod, the Veil of Wiyu, and a copy of the *Omnilex* in the quest “A Relic Reborn.”",
         "points": 30,
-        "order": 14,
+        "order": 31,
         "patch": "2.0",
         "owned": "0%",
         "icon": "https://ffxivcollect.com/images/achievements/2502.png",
         "category": {
-            "id": 19,
-            "name": "Items"
+            "id": 62,
+            "name": "Relic Weapons"
         },
         "type": {
             "id": 4,
