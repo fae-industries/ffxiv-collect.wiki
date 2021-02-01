@@ -13,9 +13,10 @@ GET https://ffxivcollect.com/api/bardings/1
 {
     "id": 1,
     "name": "Lominsan Saddle",
+    "order": 1,
     "patch": "2.0",
     "item_id": null,
-    "owned": "21%",
+    "owned": "56%",
     "icon": "https://ffxivcollect.com/images/bardings/1.png",
     "sources": [
         {
