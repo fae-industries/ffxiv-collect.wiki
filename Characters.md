@@ -17,52 +17,56 @@ GET https://ffxivcollect.com/api/characters/7660136
     "id": 7660136,
     "name": "Raelys Skyborn",
     "server": "Behemoth",
-    "portrait": "https://img2.finalfantasyxiv.com/f/b5c5262d6b815323429226b5c40ba9c2_be20385e18333edb329d4574f364a1f0fl0_640x873.jpg?1593042831",
-    "avatar": "https://img2.finalfantasyxiv.com/f/b5c5262d6b815323429226b5c40ba9c2_be20385e18333edb329d4574f364a1f0fc0_96x96.jpg?1593042831",
-    "last_parsed": "2020-06-25T00:16:42.000Z",
+    "portrait": "https://img2.finalfantasyxiv.com/f/b5c5262d6b815323429226b5c40ba9c2_be20385e18333edb329d4574f364a1f0fl0_640x873.jpg?1612198782",
+    "avatar": "https://img2.finalfantasyxiv.com/f/b5c5262d6b815323429226b5c40ba9c2_be20385e18333edb329d4574f364a1f0fc0_96x96.jpg?1612198782",
+    "last_parsed": "2021-02-01T17:29:17.000Z",
     "verified": true,
     "achievements": {
-        "count": 1358,
-        "total": 2535,
-        "points": 11805,
-        "points_total": 23095,
+        "count": 1452,
+        "total": 2694,
+        "points": 12645,
+        "points_total": 24690,
         "public": true
     },
     "mounts": {
-        "count": 102,
-        "total": 170
+        "count": 113,
+        "total": 187
     },
     "minions": {
-        "count": 286,
-        "total": 368
+        "count": 305,
+        "total": 391
     },
     "orchestrions": {
-        "count": 313,
-        "total": 380
-    },
-    "emotes": {
-        "count": 65,
-        "total": 91
-    },
-    "bardings": {
-        "count": 33,
-        "total": 75
-    },
-    "hairstyles": {
-        "count": 11,
-        "total": 21
-    },
-    "armoires": {
-        "count": 0,
-        "total": 474
+        "count": 344,
+        "total": 429
     },
     "spells": {
         "count": 80,
         "total": 80
     },
+    "emotes": {
+        "count": 73,
+        "total": 107
+    },
+    "bardings": {
+        "count": 35,
+        "total": 77
+    },
+    "hairstyles": {
+        "count": 12,
+        "total": 24
+    },
+    "armoires": {
+        "count": 0,
+        "total": 487
+    },
+    "fashions": {
+        "count": 7,
+        "total": 12
+    },
     "triad": {
-        "count": 293,
-        "total": 293
+        "count": 309,
+        "total": 310
     }
 }
 ```
