@@ -18,9 +18,9 @@ GET https://ffxivcollect.com/api/records/1
     "location": "Southern Front",
     "patch": "5.35",
     "linked_record_id": null,
-    "owned": "100%",
-    "image": "http://localhost:3000/images/records/large/1.png",
-    "icon": "http://localhost:3000/images/records/small/1.png",
+    "owned": "86%",
+    "image": "https://ffxivcollect.com/images/records/large/1.png",
+    "icon": "https://ffxivcollect.com/images/records/small/1.png",
     "sources": [
         {
             "type": "Bozja",
